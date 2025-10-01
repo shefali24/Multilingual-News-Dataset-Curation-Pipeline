@@ -1,0 +1,23 @@
+# Ignore raw datasets
+data/
+*.csv
+*.xlsx
+
+# Ignore outputs
+outputs/
+
+# Python cache & virtual env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.swp
+.env/
+.venv/
+dataset_env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+EDA1.ipynb
+

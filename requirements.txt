@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+spacy
+transformers
+langid
+ftfy
+regex
+scikit-learn
+openpyxl
